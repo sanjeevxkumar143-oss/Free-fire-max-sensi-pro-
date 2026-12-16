@@ -1,0 +1,17 @@
+{
+  "name": "ff-sensipro",
+  "version": "1.0.0",
+  "description": "FF SensiPro - Free Fire Sensitivity & DPI Store",
+  "main": "www/index.html",
+  "scripts": {
+    "build": "echo Static www ready"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}

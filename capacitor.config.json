@@ -1,0 +1,8 @@
+{
+  "appId": "com.arjunsarkar.ffsensipro",
+  "appName": "FF SensiPro",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

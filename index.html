@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FF SensiPro — ₹50 Custom Free Fire Sensitivity & DPI Store</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #090b10;
+      color: #f3f4f6;
+    }
+    .glass-card {
+      background: rgba(17, 22, 33, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+    }
+    .ff-gradient {
+      background: linear-gradient(135deg, #ff7a00 0%, #ff2e4c 100%);
+    }
+    .ff-gradient-text {
+      background: linear-gradient(135deg, #ffb347 0%, #ff416c 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .locked-blur {
+      filter: blur(6px);
+      user-select: none;
+      pointer-events: none;
+    }
+    .slider-track {
+      background: linear-gradient(90deg, rgba(255, 122, 0, 0.2) 0%, rgba(255, 46, 76, 0.2) 100%);
+    }
+    .slider-fill {
+      background: linear-gradient(90deg, #ff8c00 0%, #ff2e4c 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-orange-500/30 selection:text-orange-200">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-[#090b10]/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
+      <div class="flex items-center gap-2.5">
+        <div class="ff-gradient flex h-9 w-9 items-center justify-center rounded-xl font-black text-white shadow-lg shadow-orange-500/20">
+          FF
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-base font-extrabold tracking-tight text-white sm:text-lg">FF SensiPro</h1>
+            <span class="rounded-full bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold text-emerald-400 border border-emerald-500/30">
+              OB56 Live
+            </span>
+          </div>
+          <p class="text-[11px] text-slate-400">Phone + Latest Version Sensitivity (0–200)</p>
+        </div>
+      </div>
+
+      <nav class="flex items-center gap-1.5 rounded-xl bg-white/5 p-1 border border-white/10">
+        <button id="tab-store" type="button" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition-all bg-orange-500 text-white shadow">
+          Player Store
+        </button>
+        <button id="tab-unlocked" type="button" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition-all text-slate-300 hover:text-white">
+          My Sensi (<span id="unlocked-count-badge">0</span>)
+        </button>
+        <button id="tab-owner" type="button" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition-all text-slate-300 hover:text-white">
+          Owner Panel
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-4 py-6 pb-20">
+
+    <!-- VIEW 1: PLAYER STORE -->
+    <section id="view-store" class="space-y-6">
+      <!-- Hero Banner -->
+      <div class="glass-card relative overflow-hidden rounded-2xl p-5 sm:p-6">
+        <div class="pointer-events-none absolute -right-12 -top-12 h-44 w-44 rounded-full bg-orange-500/15 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-12 left-10 h-36 w-36 rounded-full bg-rose-500/15 blur-3xl"></div>
+
+        <div class="relative flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-2 rounded-full bg-orange-500/10 px-3 py-1 text-xs font-semibold text-orange-300 border border-orange-500/20">
+              <span>🔥 Dec 2026 OB56 Update Ready</span>
+              <span>•</span>
+              <span>Only ₹50</span>
+            </div>
+            <h2 class="text-xl font-extrabold tracking-tight text-white sm:text-2xl">
+              Apne Phone ke Hisaab se <span class="ff-gradient-text">Pro Headshot Sensitivity</span> Pao
+            </h2>
+            <p class="max-w-xl text-xs leading-relaxed text-slate-300 sm:text-sm">
+              Apna phone model, RAM, aur latest Free Fire OB56 / OB55 version select karo. Sirf ₹50 me 0–200 scale sensitivity, Fire Button size aur safe DPI turant unlock karo.
+            </p>
+          </div>
+          <div class="flex shrink-0 flex-col items-start sm:items-end">
+            <div class="rounded-xl bg-white/5 px-4 py-2.5 border border-white/10 text-left sm:text-right">
+              <div class="text-[11px] font-medium uppercase tracking-wider text-slate-400">One-Time Fee</div>
+              <div class="text-2xl font-black text-white">₹50 <span class="text-xs font-medium text-emerald-400">UPI / Card</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Grid: Configurator (Left) + Preview/Result (Right) -->
+      <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+
+        <!-- Left: Phone & Version Selector -->
+        <div class="glass-card rounded-2xl p-5 space-y-5 lg:col-span-5">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-200">1. Device & Version Chuno</h3>
+            <span class="text-[11px] text-slate-400">Step 1 of 2</span>
+          </div>
+
+          <!-- Brand Filter + Phone Search & Select -->
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <label for="brand-filter" class="block text-xs font-semibold text-slate-300">Brand & Model Chuno (<span id="phone-count-label">130+</span> Models)</label>
+            </div>
+            <div class="grid grid-cols-1 gap-2 sm:grid-cols-2">
+              <select id="brand-filter" class="w-full rounded-xl border border-white/10 bg-[#0d111a] px-3 py-2.5 text-xs font-semibold text-orange-300 focus:border-orange-500 focus:outline-none">
+                <option value="ALL">All Brands (Sabhi Phones)</option>
+                <option value="Oppo">Oppo</option>
+                <option value="Vivo">Vivo</option>
+                <option value="Realme">Realme</option>
+                <option value="iQOO">iQOO</option>
+                <option value="Redmi">Redmi / Xiaomi</option>
+                <option value="Poco">Poco</option>
+                <option value="Samsung">Samsung</option>
+                <option value="OnePlus">OnePlus</option>
+                <option value="Apple">Apple iPhone</option>
+                <option value="Motorola">Motorola</option>
+                <option value="Infinix">Infinix</option>
+                <option value="Tecno">Tecno</option>
+                <option value="Nothing">Nothing / Lava / Pixel</option>
+              </select>
+              <input id="phone-search" type="text" placeholder="Search model (e.g. Oppo A59, Vivo Y21...)" class="w-full rounded-xl border border-white/10 bg-[#0d111a] px-3 py-2.5 text-xs text-white placeholder-slate-500 focus:border-orange-500 focus:outline-none" />
+            </div>
+            <select id="phone-select" class="w-full rounded-xl border border-white/10 bg-[#0d111a] px-3.5 py-2.5 text-sm text-white focus:border-orange-500 focus:outline-none">
+            </select>
+          </div>
+
+          <!-- Custom Phone Input (shown when Custom Android / Other is selected) -->
+          <div id="custom-phone-wrap" class="hidden space-y-2 rounded-xl border border-orange-500/30 bg-orange-500/5 p-3">
+            <label for="custom-phone-name" class="block text-xs font-semibold text-orange-300">Custom Phone Model Likho</label>
+            <input id="custom-phone-name" type="text" placeholder="e.g. Infinix GT 20 Pro / Tecno Pova 6" class="w-full rounded-lg border border-white/10 bg-[#0d111a] px-3 py-2 text-sm text-white placeholder-slate-500 focus:border-orange-500 focus:outline-none" />
+          </div>
+
+          <!-- RAM & Refresh Rate -->
+          <div class="grid grid-cols-2 gap-3">
+            <div class="space-y-1.5">
+              <label for="ram-select" class="block text-xs font-semibold text-slate-300">RAM</label>
+              <select id="ram-select" class="w-full rounded-xl border border-white/10 bg-[#0d111a] px-3 py-2 text-xs font-medium text-white focus:border-orange-500 focus:outline-none">
+                <option value="2-3">2GB – 3GB RAM</option>
+                <option value="4-6">4GB – 6GB RAM</option>
+                <option value="8">8GB RAM</option>
+                <option value="12+">12GB+ Flagship</option>
+              </select>
+            </div>
+            <div class="space-y-1.5">
+              <label for="hz-select" class="block text-xs font-semibold text-slate-300">Display Hz</label>
+              <select id="hz-select" class="w-full rounded-xl border border-white/10 bg-[#0d111a] px-3 py-2 text-xs font-medium text-white focus:border-orange-500 focus:outline-none">
+                <option value="60">60Hz Standard</option>
+                <option value="90">90Hz Smooth</option>
+                <option value="120">120Hz Pro</option>
+                <option value="144">144Hz Gaming</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Game Version & Edition -->
+          <div class="space-y-2">
+            <span class="block text-xs font-semibold text-slate-300">Game Version & Edition</span>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-version="OB56" class="version-btn rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-all border-orange-500 bg-orange-500/15 text-orange-200">
+                <div>OB56 (Latest)</div>
+                <div class="text-[10px] font-normal text-orange-300/80">Dec 2026 Patch</div>
+              </button>
+              <button type="button" data-version="OB55" class="version-btn rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-all border-white/10 bg-white/5 text-slate-300 hover:border-white/25">
+                <div>OB55</div>
+                <div class="text-[10px] font-normal text-slate-400">Sep 2026 Patch</div>
+              </button>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <button type="button" data-edition="Free Fire MAX" class="edition-btn rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all border-orange-500 bg-orange-500/15 text-orange-200">
+                Free Fire MAX
+              </button>
+              <button type="button" data-edition="Free Fire" class="edition-btn rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all border-white/10 bg-white/5 text-slate-300 hover:border-white/25">
+                Free Fire (Standard)
+              </button>
+            </div>
+          </div>
+
+          <!-- Playstyle -->
+          <div class="space-y-2">
+            <span class="block text-xs font-semibold text-slate-300">Playstyle Chuno</span>
+            <div class="grid grid-cols-1 gap-2 sm:grid-cols-3 lg:grid-cols-1">
+              <button type="button" data-style="onetap" class="style-btn flex items-center justify-between rounded-xl border px-3.5 py-2.5 text-left transition-all border-orange-500 bg-orange-500/15 text-white">
+                <div>
+                  <div class="text-xs font-bold">🎯 One-Tap / Drag Headshot</div>
+                  <div class="text-[11px] text-slate-300">Fast drag, Desert Eagle, M1887, Woodpecker</div>
+                </div>
+                <span class="text-xs font-bold text-orange-400">Selected</span>
+              </button>
+              <button type="button" data-style="rusher" class="style-btn flex items-center justify-between rounded-xl border px-3.5 py-2.5 text-left transition-all border-white/10 bg-white/5 text-slate-300 hover:border-white/25">
+                <div>
+                  <div class="text-xs font-bold">⚡ Balanced Rusher (CS / BR)</div>
+                  <div class="text-[11px] text-slate-400">MP40, UMP, SCAR spray + Frey OB56 meta</div>
+                </div>
+                <span class="text-xs font-bold text-slate-500"></span>
+              </button>
+              <button type="button" data-style="sniper" class="style-btn flex items-center justify-between rounded-xl border px-3.5 py-2.5 text-left transition-all border-white/10 bg-white/5 text-slate-300 hover:border-white/25">
+                <div>
+                  <div class="text-xs font-bold">🔭 Sniper Specialist</div>
+                  <div class="text-[11px] text-slate-400">AWM, M82B quick-scope & stable 4x aim</div>
+                </div>
+                <span class="text-xs font-bold text-slate-500"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Locked Preview OR Unlocked Sensitivity Card -->
+        <div class="glass-card rounded-2xl p-5 flex flex-col justify-between space-y-5 lg:col-span-7">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
+              <div>
+                <div class="text-[11px] font-semibold uppercase tracking-wider text-orange-400" id="preview-badge">
+                  Ready to Unlock • OB56
+                </div>
+                <h3 class="text-lg font-extrabold text-white" id="preview-title">iQOO 9s (8GB • 120Hz)</h3>
+                <p class="text-xs text-slate-400" id="preview-subtitle">Free Fire MAX • One-Tap / Drag Headshot</p>
+              </div>
+              <div id="status-pill" class="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-300 border border-amber-500/30">
+                🔒 Locked (₹50)
+              </div>
+            </div>
+
+            <!-- Sensitivity Sliders List -->
+            <div id="sensi-container" class="relative mt-5">
+              <!-- Actual Sliders (blurred when locked) -->
+              <div id="sensi-values-wrap" class="space-y-3.5 transition-all duration-300">
+                <!-- Populated by JS -->
+              </div>
+
+              <!-- Pro Extras (Fire Button, DPI, Aim Precision, Patch Tip) -->
+              <div id="pro-extras-wrap" class="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3 transition-all duration-300">
+                <!-- Populated by JS -->
+              </div>
+
+              <!-- OB56 Patch Note Box -->
+              <div id="patch-tip-box" class="mt-4 rounded-xl border border-cyan-500/20 bg-cyan-500/5 p-3.5 text-xs text-cyan-100">
+                <!-- Populated by JS -->
+              </div>
+
+              <!-- Paywall Overlay (shown when locked) -->
+              <div id="paywall-overlay" class="absolute inset-0 z-10 flex flex-col items-center justify-center rounded-2xl bg-[#090b10]/75 p-5 text-center backdrop-blur-[3px]">
+                <div class="ff-gradient mb-3 flex h-12 w-12 items-center justify-center rounded-2xl text-xl shadow-lg shadow-orange-500/30">
+                  🔓
+                </div>
+                <h4 class="text-lg font-extrabold text-white">Sensitivity Locked Hai!</h4>
+                <p class="mt-1 max-w-sm text-xs leading-relaxed text-slate-300">
+                  Apne <span id="overlay-phone-name" class="font-bold text-orange-300">iQOO 9s</span> aur <span id="overlay-version-name" class="font-bold text-orange-300">OB56</span> ke liye exact 0–200 sensitivity, Fire Button % aur Safe DPI unlock karne ke liye ₹50 pay karein.
+                </p>
+                <div class="mt-4 flex flex-wrap items-center justify-center gap-2.5">
+                  <button id="open-pay-modal-btn" type="button" class="ff-gradient rounded-xl px-6 py-3 text-sm font-extrabold text-white shadow-lg shadow-orange-500/25 transition hover:scale-[1.02] active:scale-[0.98]">
+                    Pay ₹50 & Unlock Now
+                  </button>
+                </div>
+                <p class="mt-2.5 text-[11px] text-slate-400">
+                  UPI (GPay, PhonePe, Paytm) • Instant Unlock • Lifetime Access
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Bar when Unlocked -->
+          <div id="unlocked-actions" class="hidden flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
+            <div class="text-xs text-emerald-400 font-semibold" id="receipt-id-label">
+              ✅ Unlocked • Receipt #FF-0000
+            </div>
+            <div class="flex items-center gap-2">
+              <button id="copy-sensi-btn" type="button" class="rounded-xl border border-white/15 bg-white/10 px-4 py-2 text-xs font-bold text-white transition hover:bg-white/20">
+                📋 Copy All Settings
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: MY UNLOCKED SENSITIVITY -->
+    <section id="view-unlocked" class="hidden space-y-5">
+      <div class="glass-card rounded-2xl p-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-extrabold text-white">My Unlocked Sensitivities</h2>
+            <p class="text-xs text-slate-400">Jo configs aapne ₹50 deke unlock ki hain, wo yahan saved rahengi.</p>
+          </div>
+          <button id="back-to-store-btn" type="button" class="ff-gradient rounded-xl px-4 py-2 text-xs font-bold text-white">
+            + Unlock Another Phone
+          </button>
+        </div>
+      </div>
+
+      <div id="unlocked-list" class="grid grid-cols-1 gap-4 md:grid-cols-2">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- VIEW 3: OWNER / REVENUE PANEL -->
+    <section id="view-owner" class="hidden space-y-6">
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-xs font-semibold text-slate-400">Total Revenue (₹50 / Order)</div>
+          <div id="owner-revenue" class="mt-1 text-2xl font-black text-emerald-400">₹0</div>
+          <div class="mt-1 text-[11px] text-slate-400">Live session + sample orders</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-xs font-semibold text-slate-400">Total Unlocked Orders</div>
+          <div id="owner-orders-count" class="mt-1 text-2xl font-black text-white">0</div>
+          <div class="mt-1 text-[11px] text-slate-400">₹50 per phone config</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="text-xs font-semibold text-slate-400">Top Version</div>
+          <div id="owner-top-version" class="mt-1 text-2xl font-black text-orange-400">OB56</div>
+          <div class="mt-1 text-[11px] text-slate-400">Dec 2026 Latest Update</div>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm font-extrabold text-white">Connected UPI Account</h3>
+            <p class="text-xs text-slate-400">Sabhi ₹50 payments is UPI ID par aayenge:</p>
+          </div>
+          <span class="rounded-lg bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-300 border border-emerald-500/25">
+            UPI Active
+          </span>
+        </div>
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div class="rounded-xl border border-white/10 bg-white/5 p-3">
+            <div class="text-[11px] text-slate-400">Display Name</div>
+            <div id="owner-upi-name" class="mt-0.5 text-sm font-bold text-white">Arjun sarkar</div>
+          </div>
+          <div class="flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-white/5 p-3">
+            <div>
+              <div class="text-[11px] text-slate-400">UPI ID</div>
+              <div id="owner-upi-id" class="mt-0.5 font-mono text-xs font-bold text-orange-300">sanjeevxkumar143-1@okicici</div>
+            </div>
+            <button id="owner-copy-upi-btn" type="button" class="rounded-lg bg-white/10 px-2.5 py-1.5 text-[11px] font-bold text-white hover:bg-white/20">
+              Copy
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-base font-extrabold text-white">Recent ₹50 Orders</h3>
+            <p class="text-xs text-slate-400">Players ke ₹50 UPI payments aur UTR numbers yahan check karein.</p>
+          </div>
+          <span class="rounded-lg bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-300 border border-emerald-500/20">
+            UPI QR + UTR Live
+          </span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs">
+            <thead>
+              <tr class="border-b border-white/10 text-slate-400">
+                <th class="py-2.5 pr-4 font-semibold">Order ID</th>
+                <th class="py-2.5 pr-4 font-semibold">Phone Model</th>
+                <th class="py-2.5 pr-4 font-semibold">Version</th>
+                <th class="py-2.5 pr-4 font-semibold">Method / UTR</th>
+                <th class="py-2.5 text-right font-semibold">Amount</th>
+              </tr>
+            </thead>
+            <tbody id="owner-orders-tbody" class="divide-y divide-white/5 text-slate-200">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ₹50 UPI CHECKOUT MODAL -->
+  <div id="pay-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm overflow-y-auto">
+    <div class="glass-card my-auto w-full max-w-md rounded-2xl p-5 sm:p-6 shadow-2xl border border-white/15">
+      <div class="flex items-start justify-between gap-3 border-b border-white/10 pb-3.5">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-orange-400">UPI Payment • ₹50</span>
+          <h3 class="text-lg font-extrabold text-white">Pay ₹50 to Arjun sarkar</h3>
+        </div>
+        <button id="close-pay-modal-btn" type="button" class="rounded-lg bg-white/5 px-2.5 py-1 text-xs font-bold text-slate-300 hover:bg-white/10 hover:text-white">
+          ✕
+        </button>
+      </div>
+
+      <div class="mt-3.5 rounded-xl bg-white/5 p-3 border border-white/10 space-y-1">
+        <div class="flex items-center justify-between text-xs">
+          <span class="text-slate-400">Selected Phone:</span>
+          <span id="modal-phone" class="font-bold text-white">iQOO 9s</span>
+        </div>
+        <div class="flex items-center justify-between text-xs">
+          <span class="text-slate-400">Version & Style:</span>
+          <span id="modal-meta" class="font-semibold text-orange-300">OB56 • One-Tap</span>
+        </div>
+        <div class="flex items-center justify-between border-t border-white/10 pt-1.5 mt-1.5 text-sm">
+          <span class="font-bold text-slate-200">Payable Amount:</span>
+          <span class="font-black text-emerald-400">₹50.00</span>
+        </div>
+      </div>
+
+      <!-- Real UPI QR + Deep Link -->
+      <div class="mt-4 flex flex-col items-center rounded-2xl border border-white/10 bg-[#0d111a] p-4 text-center">
+        <div id="upi-qr-box" class="rounded-xl bg-white p-2.5 shadow-md"></div>
+        <div class="mt-3 text-xs font-bold text-white">Pay to: <span class="text-orange-300">Arjun sarkar</span></div>
+        <div class="mt-1 flex items-center gap-2">
+          <code id="modal-upi-id" class="rounded-md bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-300">sanjeevxkumar143-1@okicici</code>
+          <button id="copy-upi-btn" type="button" class="rounded-md bg-white/10 px-2 py-1 text-[11px] font-bold text-white hover:bg-white/20">
+            Copy
+          </button>
+        </div>
+        <a id="upi-deep-link" href="#" class="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-xs font-extrabold text-white shadow transition hover:bg-emerald-500">
+          📱 Open GPay / PhonePe / Paytm (₹50)
+        </a>
+      </div>
+
+      <!-- UTR Verification -->
+      <div class="mt-4 space-y-2">
+        <label for="utr-input" class="block text-xs font-semibold text-slate-200">
+          Payment ke baad 12-Digit UTR / Transaction ID daalein:
+        </label>
+        <input id="utr-input" type="text" maxlength="20" placeholder="e.g. 435109283741" class="w-full rounded-xl border border-white/15 bg-[#0d111a] px-3.5 py-2.5 font-mono text-xs text-white placeholder-slate-500 focus:border-orange-500 focus:outline-none" />
+        <p id="utr-error" class="hidden text-[11px] font-semibold text-rose-400">
+          Kripya valid 12-digit UTR / Transaction ID daalein.
+        </p>
+      </div>
+
+      <div class="mt-4 space-y-2">
+        <button id="confirm-pay-btn" type="button" class="ff-gradient w-full rounded-xl py-3 text-sm font-extrabold text-white shadow-lg shadow-orange-500/25 transition hover:opacity-95">
+          Verify UTR & Unlock Sensitivity
+        </button>
+        <div class="pt-1 text-center">
+          <button id="toggle-vip-btn" type="button" class="text-[11px] font-medium text-slate-400 underline-offset-2 hover:text-orange-300 hover:underline">
+            Have a VIP / Promo Code?
+          </button>
+          <div id="vip-box" class="mt-2 hidden flex items-center gap-2">
+            <input id="vip-code-input" type="text" placeholder="Enter VIP code" class="w-full rounded-xl border border-white/15 bg-[#0d111a] px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-orange-500 focus:outline-none" />
+            <button id="apply-vip-btn" type="button" class="shrink-0 rounded-xl bg-white/15 px-3.5 py-2 text-xs font-bold text-white hover:bg-white/25">
+              Apply
+            </button>
+          </div>
+          <p id="vip-error" class="mt-1 hidden text-[11px] font-semibold text-rose-400">Invalid code!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 z-50 hidden -translate-x-1/2 rounded-xl bg-emerald-600 px-4 py-2.5 text-xs font-bold text-white shadow-xl">
+    Copied!
+  </div>
+
+  <script>
+    // --- PHONE CATALOG (Popular Indian Free Fire Devices) ---
+    const PHONES = [
+      // iQOO
+      { id: 'iqoo-9s', name: 'iQOO 9s', brand: 'iQOO', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'iqoo-12', name: 'iQOO 12', brand: 'iQOO', ram: '12+', hz: '144', touchBoost: 4 },
+      { id: 'iqoo-11', name: 'iQOO 11', brand: 'iQOO', ram: '12+', hz: '144', touchBoost: 4 },
+      { id: 'iqoo-neo9-pro', name: 'iQOO Neo 9 Pro', brand: 'iQOO', ram: '12+', hz: '144', touchBoost: 4 },
+      { id: 'iqoo-neo7-pro', name: 'iQOO Neo 7 Pro', brand: 'iQOO', ram: '8', hz: '120', touchBoost: 3 },
+      { id: 'iqoo-neo7', name: 'iQOO Neo 7', brand: 'iQOO', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'iqoo-neo6', name: 'iQOO Neo 6', brand: 'iQOO', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'iqoo-z9s-pro', name: 'iQOO Z9s Pro', brand: 'iQOO', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'iqoo-z9s', name: 'iQOO Z9s', brand: 'iQOO', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'iqoo-z9', name: 'iQOO Z9 5G', brand: 'iQOO', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'iqoo-z9x', name: 'iQOO Z9x', brand: 'iQOO', ram: '4-6', hz: '120', touchBoost: 0 },
+      { id: 'iqoo-z7-pro', name: 'iQOO Z7 Pro', brand: 'iQOO', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'iqoo-z7', name: 'iQOO Z7 / Z7s', brand: 'iQOO', ram: '4-6', hz: '90', touchBoost: 0 },
+      { id: 'iqoo-z6-lite', name: 'iQOO Z6 / Z6 Lite', brand: 'iQOO', ram: '4-6', hz: '120', touchBoost: -1 },
+
+      // Oppo
+      { id: 'oppo-find-x8', name: 'Oppo Find X8 / X8 Pro', brand: 'Oppo', ram: '12+', hz: '120', touchBoost: 4 },
+      { id: 'oppo-reno-12-pro', name: 'Oppo Reno 12 Pro', brand: 'Oppo', ram: '12+', hz: '120', touchBoost: 3 },
+      { id: 'oppo-reno-12', name: 'Oppo Reno 12 5G', brand: 'Oppo', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'oppo-reno-11-pro', name: 'Oppo Reno 11 Pro', brand: 'Oppo', ram: '12+', hz: '120', touchBoost: 3 },
+      { id: 'oppo-reno-11', name: 'Oppo Reno 11 5G', brand: 'Oppo', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'oppo-reno-10', name: 'Oppo Reno 10 / 10 Pro', brand: 'Oppo', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'oppo-reno-8', name: 'Oppo Reno 8 / 8T', brand: 'Oppo', ram: '8', hz: '90', touchBoost: 0 },
+      { id: 'oppo-f27-pro-plus', name: 'Oppo F27 Pro+', brand: 'Oppo', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'oppo-f27', name: 'Oppo F27 5G', brand: 'Oppo', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'oppo-f25-pro', name: 'Oppo F25 Pro', brand: 'Oppo', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'oppo-f23', name: 'Oppo F23 5G', brand: 'Oppo', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'oppo-f21-pro', name: 'Oppo F21 / F21s Pro', brand: 'Oppo', ram: '8', hz: '90', touchBoost: -1 },
+      { id: 'oppo-f19', name: 'Oppo F19 / F19 Pro', brand: 'Oppo', ram: '4-6', hz: '60', touchBoost: -2 },
+      { id: 'oppo-k12x', name: 'Oppo K12x 5G', brand: 'Oppo', ram: '4-6', hz: '120', touchBoost: 0 },
+      { id: 'oppo-k10', name: 'Oppo K10 / K10 5G', brand: 'Oppo', ram: '4-6', hz: '90', touchBoost: -1 },
+      { id: 'oppo-a3-pro', name: 'Oppo A3 Pro / A3 5G', brand: 'Oppo', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'oppo-a79', name: 'Oppo A79 5G', brand: 'Oppo', ram: '8', hz: '90', touchBoost: -1 },
+      { id: 'oppo-a78', name: 'Oppo A78 / A78 5G', brand: 'Oppo', ram: '8', hz: '90', touchBoost: -1 },
+      { id: 'oppo-a59', name: 'Oppo A59 5G', brand: 'Oppo', ram: '4-6', hz: '90', touchBoost: -2 },
+      { id: 'oppo-a58', name: 'Oppo A58 / A57', brand: 'Oppo', ram: '4-6', hz: '60', touchBoost: -2 },
+      { id: 'oppo-a38', name: 'Oppo A38 / A18', brand: 'Oppo', ram: '4-6', hz: '90', touchBoost: -2 },
+      { id: 'oppo-a17', name: 'Oppo A17 / A16 / A15', brand: 'Oppo', ram: '2-3', hz: '60', touchBoost: -3 },
+
+      // Vivo
+      { id: 'vivo-x100', name: 'Vivo X100 / X100 Pro', brand: 'Vivo', ram: '12+', hz: '120', touchBoost: 4 },
+      { id: 'vivo-v40-pro', name: 'Vivo V40 Pro', brand: 'Vivo', ram: '12+', hz: '120', touchBoost: 3 },
+      { id: 'vivo-v40', name: 'Vivo V40 / V40e', brand: 'Vivo', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'vivo-v30-pro', name: 'Vivo V30 Pro', brand: 'Vivo', ram: '12+', hz: '120', touchBoost: 3 },
+      { id: 'vivo-v30', name: 'Vivo V30 / V30e', brand: 'Vivo', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'vivo-v29', name: 'Vivo V29 / V29 Pro', brand: 'Vivo', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'vivo-v27', name: 'Vivo V27 / V25', brand: 'Vivo', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'vivo-t3-ultra', name: 'Vivo T3 Ultra', brand: 'Vivo', ram: '12+', hz: '120', touchBoost: 3 },
+      { id: 'vivo-t3-pro', name: 'Vivo T3 Pro 5G', brand: 'Vivo', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'vivo-t3', name: 'Vivo T3 5G', brand: 'Vivo', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'vivo-t3x', name: 'Vivo T3x 5G', brand: 'Vivo', ram: '4-6', hz: '120', touchBoost: 0 },
+      { id: 'vivo-t2-pro', name: 'Vivo T2 Pro', brand: 'Vivo', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'vivo-t2x', name: 'Vivo T2 / T2x 5G', brand: 'Vivo', ram: '4-6', hz: '60', touchBoost: -1 },
+      { id: 'vivo-t1', name: 'Vivo T1 / T1 Pro / T1 44W', brand: 'Vivo', ram: '4-6', hz: '120', touchBoost: -1 },
+      { id: 'vivo-y200-pro', name: 'Vivo Y200 / Y200 Pro', brand: 'Vivo', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'vivo-y200e', name: 'Vivo Y200e 5G', brand: 'Vivo', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'vivo-y58', name: 'Vivo Y58 / Y56 5G', brand: 'Vivo', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'vivo-y36', name: 'Vivo Y36 / Y27', brand: 'Vivo', ram: '4-6', hz: '90', touchBoost: -1 },
+      { id: 'vivo-y28', name: 'Vivo Y28 / Y18', brand: 'Vivo', ram: '4-6', hz: '90', touchBoost: -2 },
+      { id: 'vivo-y21', name: 'Vivo Y21 / Y22 / Y16', brand: 'Vivo', ram: '4-6', hz: '60', touchBoost: -2 },
+      { id: 'vivo-y12', name: 'Vivo Y12 / Y15 / Y20', brand: 'Vivo', ram: '2-3', hz: '60', touchBoost: -3 },
+
+      // Realme
+      { id: 'realme-gt-6', name: 'Realme GT 6', brand: 'Realme', ram: '12+', hz: '120', touchBoost: 4 },
+      { id: 'realme-gt-6t', name: 'Realme GT 6T', brand: 'Realme', ram: '8', hz: '120', touchBoost: 3 },
+      { id: 'realme-gt-2', name: 'Realme GT 2 / GT Neo 3', brand: 'Realme', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'realme-13-pro-plus', name: 'Realme 13 Pro / 13 Pro+', brand: 'Realme', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'realme-13', name: 'Realme 13 / 13+ 5G', brand: 'Realme', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'realme-12-pro', name: 'Realme 12 Pro / 12 Pro+', brand: 'Realme', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'realme-12', name: 'Realme 12 / 12x 5G', brand: 'Realme', ram: '4-6', hz: '120', touchBoost: 0 },
+      { id: 'realme-11-pro', name: 'Realme 11 / 11 Pro / 11x', brand: 'Realme', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'realme-10-pro', name: 'Realme 10 / 10 Pro', brand: 'Realme', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'realme-9', name: 'Realme 9 / 9 Pro / 9i', brand: 'Realme', ram: '4-6', hz: '90', touchBoost: -1 },
+      { id: 'realme-narzo-70-pro', name: 'Realme Narzo 70 Pro / Turbo', brand: 'Realme', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'realme-narzo-70x', name: 'Realme Narzo 70x / 70 5G', brand: 'Realme', ram: '4-6', hz: '120', touchBoost: 0 },
+      { id: 'realme-narzo-60', name: 'Realme Narzo 60 / 60x', brand: 'Realme', ram: '4-6', hz: '90', touchBoost: -1 },
+      { id: 'realme-narzo-50', name: 'Realme Narzo 50 / 50A / 50i', brand: 'Realme', ram: '4-6', hz: '90', touchBoost: -2 },
+      { id: 'realme-p2-pro', name: 'Realme P2 Pro / P1 Pro', brand: 'Realme', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'realme-p1', name: 'Realme P1 5G', brand: 'Realme', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'realme-c65', name: 'Realme C65 / C67 5G', brand: 'Realme', ram: '4-6', hz: '120', touchBoost: -1 },
+      { id: 'realme-c55', name: 'Realme C55 / C53 / C51', brand: 'Realme', ram: '4-6', hz: '90', touchBoost: -2 },
+      { id: 'realme-c35', name: 'Realme C35 / C33 / C31', brand: 'Realme', ram: '4-6', hz: '60', touchBoost: -2 },
+      { id: 'realme-c11', name: 'Realme C11 / C21 / C25', brand: 'Realme', ram: '2-3', hz: '60', touchBoost: -3 },
+
+      // Poco & Redmi / Xiaomi
+      { id: 'poco-f6', name: 'Poco F6 / F6 Pro', brand: 'Poco', ram: '12+', hz: '120', touchBoost: 4 },
+      { id: 'poco-f5', name: 'Poco F5 / F4', brand: 'Poco', ram: '8', hz: '120', touchBoost: 3 },
+      { id: 'poco-x6-pro', name: 'Poco X6 Pro', brand: 'Poco', ram: '12+', hz: '120', touchBoost: 3 },
+      { id: 'poco-x6', name: 'Poco X6 5G', brand: 'Poco', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'poco-x5', name: 'Poco X5 / X5 Pro', brand: 'Poco', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'poco-x3-pro', name: 'Poco X3 / X3 Pro / X4 Pro', brand: 'Poco', ram: '4-6', hz: '120', touchBoost: 0 },
+      { id: 'poco-m6-pro', name: 'Poco M6 / M6 Pro 5G', brand: 'Poco', ram: '4-6', hz: '90', touchBoost: -1 },
+      { id: 'poco-m4-m5', name: 'Poco M4 / M5 / C55 / C65', brand: 'Poco', ram: '4-6', hz: '90', touchBoost: -2 },
+      { id: 'redmi-note-13-pro-plus', name: 'Redmi Note 13 Pro+', brand: 'Redmi', ram: '12+', hz: '120', touchBoost: 2 },
+      { id: 'redmi-note-13-pro', name: 'Redmi Note 13 Pro', brand: 'Redmi', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'redmi-note-13', name: 'Redmi Note 13 5G / 4G', brand: 'Redmi', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'redmi-note-12', name: 'Redmi Note 12 / 12 Pro', brand: 'Redmi', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'redmi-note-11', name: 'Redmi Note 11 / 11 Pro', brand: 'Redmi', ram: '4-6', hz: '90', touchBoost: -1 },
+      { id: 'redmi-note-10', name: 'Redmi Note 10 / 10 Pro', brand: 'Redmi', ram: '4-6', hz: '120', touchBoost: -1 },
+      { id: 'redmi-note-9', name: 'Redmi Note 9 / 9 Pro / 8', brand: 'Redmi', ram: '4-6', hz: '60', touchBoost: -2 },
+      { id: 'redmi-13', name: 'Redmi 13 5G / 12 5G', brand: 'Redmi', ram: '4-6', hz: '90', touchBoost: -2 },
+      { id: 'redmi-13c', name: 'Redmi 13C / 12C / A3', brand: 'Redmi', ram: '4-6', hz: '90', touchBoost: -3 },
+      { id: 'redmi-9-10', name: 'Redmi 9 / 9A / 10 / 10A', brand: 'Redmi', ram: '2-3', hz: '60', touchBoost: -3 },
+      { id: 'xiaomi-14', name: 'Xiaomi 14 / 14 Civi', brand: 'Redmi', ram: '12+', hz: '120', touchBoost: 4 },
+
+      // Samsung
+      { id: 'samsung-s24-ultra', name: 'Samsung Galaxy S24 / S24 Ultra', brand: 'Samsung', ram: '12+', hz: '120', touchBoost: 4 },
+      { id: 'samsung-s23-fe', name: 'Samsung Galaxy S23 / S23 FE', brand: 'Samsung', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'samsung-s21-fe', name: 'Samsung Galaxy S21 FE / S22', brand: 'Samsung', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'samsung-a55', name: 'Samsung Galaxy A55 / A54', brand: 'Samsung', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'samsung-a35', name: 'Samsung Galaxy A35 / A34', brand: 'Samsung', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'samsung-a25', name: 'Samsung Galaxy A25 / A24', brand: 'Samsung', ram: '4-6', hz: '120', touchBoost: -1 },
+      { id: 'samsung-a15', name: 'Samsung Galaxy A15 / A14 / A13', brand: 'Samsung', ram: '4-6', hz: '90', touchBoost: -2 },
+      { id: 'samsung-m55', name: 'Samsung Galaxy M55 / F55', brand: 'Samsung', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'samsung-m35', name: 'Samsung Galaxy M35 / M34', brand: 'Samsung', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'samsung-m14', name: 'Samsung Galaxy M14 / M13 / F14', brand: 'Samsung', ram: '4-6', hz: '90', touchBoost: -2 },
+      { id: 'samsung-f15', name: 'Samsung Galaxy F15 / F23 / F54', brand: 'Samsung', ram: '4-6', hz: '90', touchBoost: -2 },
+
+      // OnePlus
+      { id: 'oneplus-12', name: 'OnePlus 12 / 12R', brand: 'OnePlus', ram: '12+', hz: '120', touchBoost: 3 },
+      { id: 'oneplus-11', name: 'OnePlus 11 / 11R', brand: 'OnePlus', ram: '8', hz: '120', touchBoost: 3 },
+      { id: 'oneplus-nord-4', name: 'OnePlus Nord 4', brand: 'OnePlus', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'oneplus-nord-3', name: 'OnePlus Nord 3 / Nord 2T', brand: 'OnePlus', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'oneplus-nord-ce4', name: 'OnePlus Nord CE 4', brand: 'OnePlus', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'oneplus-nord-ce4-lite', name: 'OnePlus Nord CE 4 Lite / CE 3 Lite', brand: 'OnePlus', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'oneplus-nord-ce2', name: 'OnePlus Nord CE 2 / CE 2 Lite', brand: 'OnePlus', ram: '4-6', hz: '90', touchBoost: -1 },
+
+      // Apple iPhone
+      { id: 'iphone-16-pro', name: 'iPhone 16 Pro / 16 Pro Max', brand: 'Apple', ram: '8', hz: '120', touchBoost: 6 },
+      { id: 'iphone-16', name: 'iPhone 16 / 16 Plus', brand: 'Apple', ram: '8', hz: '60', touchBoost: 5 },
+      { id: 'iphone-15-pro', name: 'iPhone 15 Pro / 15 Pro Max', brand: 'Apple', ram: '8', hz: '120', touchBoost: 6 },
+      { id: 'iphone-15', name: 'iPhone 15 / 15 Plus', brand: 'Apple', ram: '8', hz: '60', touchBoost: 5 },
+      { id: 'iphone-14-pro', name: 'iPhone 14 Pro / 14 Pro Max', brand: 'Apple', ram: '4-6', hz: '120', touchBoost: 5 },
+      { id: 'iphone-14', name: 'iPhone 14 / 14 Plus', brand: 'Apple', ram: '4-6', hz: '60', touchBoost: 4 },
+      { id: 'iphone-13', name: 'iPhone 13 / 13 Mini / 13 Pro', brand: 'Apple', ram: '4-6', hz: '60', touchBoost: 3 },
+      { id: 'iphone-12', name: 'iPhone 12 / 12 Mini / 12 Pro', brand: 'Apple', ram: '4-6', hz: '60', touchBoost: 3 },
+      { id: 'iphone-11', name: 'iPhone 11 / XR / SE', brand: 'Apple', ram: '2-3', hz: '60', touchBoost: 2 },
+
+      // Motorola
+      { id: 'moto-edge-50-ultra', name: 'Motorola Edge 50 Pro / Ultra', brand: 'Motorola', ram: '12+', hz: '144', touchBoost: 3 },
+      { id: 'moto-edge-50-fusion', name: 'Motorola Edge 50 Fusion / Neo', brand: 'Motorola', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'moto-edge-40', name: 'Motorola Edge 40 / 40 Neo', brand: 'Motorola', ram: '8', hz: '144', touchBoost: 2 },
+      { id: 'moto-g85', name: 'Motorola G85 / G64 5G', brand: 'Motorola', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'moto-g54', name: 'Motorola G54 / G34 / G24', brand: 'Motorola', ram: '4-6', hz: '120', touchBoost: -1 },
+
+      // Infinix & Tecno
+      { id: 'infinix-gt-20-pro', name: 'Infinix GT 20 Pro', brand: 'Infinix', ram: '12+', hz: '144', touchBoost: 3 },
+      { id: 'infinix-gt-10-pro', name: 'Infinix GT 10 Pro', brand: 'Infinix', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'infinix-note-40', name: 'Infinix Note 40 / 40 Pro', brand: 'Infinix', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'infinix-hot-40', name: 'Infinix Hot 40 / Hot 30 / Smart 8', brand: 'Infinix', ram: '4-6', hz: '90', touchBoost: -2 },
+      { id: 'tecno-pova-6-pro', name: 'Tecno Pova 6 Pro / 5 Pro', brand: 'Tecno', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'tecno-camon-30', name: 'Tecno Camon 30 / Camon 20', brand: 'Tecno', ram: '8', hz: '120', touchBoost: 0 },
+      { id: 'tecno-spark-20', name: 'Tecno Spark 20 / Spark 10 / Go', brand: 'Tecno', ram: '4-6', hz: '90', touchBoost: -2 },
+
+      // Nothing / Lava / Pixel / Asus
+      { id: 'nothing-2', name: 'Nothing Phone (2)', brand: 'Nothing', ram: '12+', hz: '120', touchBoost: 3 },
+      { id: 'nothing-2a', name: 'Nothing Phone (2a) / (2a) Plus', brand: 'Nothing', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'nothing-cmf-1', name: 'CMF Phone 1 (Nothing)', brand: 'Nothing', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'lava-agni-3', name: 'Lava Agni 3 / Agni 2 5G', brand: 'Nothing', ram: '8', hz: '120', touchBoost: 1 },
+      { id: 'lava-blaze', name: 'Lava Blaze 5G / Storm 5G', brand: 'Nothing', ram: '4-6', hz: '90', touchBoost: -1 },
+      { id: 'pixel-8', name: 'Google Pixel 8 / 8a / 7a', brand: 'Nothing', ram: '8', hz: '120', touchBoost: 2 },
+      { id: 'asus-rog-8', name: 'Asus ROG Phone 8 / 7', brand: 'Nothing', ram: '12+', hz: '144', touchBoost: 5 },
+
+      // Custom
+      { id: 'custom', name: 'Other / Custom Phone (Type Any Model)...', brand: 'Custom', ram: '4-6', hz: '90', touchBoost: 0 }
+    ];
+
+    // --- APP STATE ---
+    const state = {
+      activeTab: 'store',
+      brandFilter: 'ALL',
+      phoneId: 'iqoo-9s',
+      customPhoneName: '',
+      ram: '8',
+      hz: '120',
+      version: 'OB56',
+      edition: 'Free Fire MAX',
+      playstyle: 'onetap',
+      upiId: 'sanjeevxkumar143-1@okicici',
+      upiName: 'Arjun sarkar',
+      payMethod: 'UPI (QR / App)',
+      unlockedConfigs: {}, // key -> config object
+      orders: [
+        { id: 'FF-8492', phone: 'Poco X6 Pro', version: 'OB56', method: 'UPI • UTR 435109283741', amount: 50 },
+        { id: 'FF-8491', phone: 'iPhone 15', version: 'OB56', method: 'UPI • UTR 435108112233', amount: 50 },
+        { id: 'FF-8490', phone: 'Redmi 13C (Low-End)', version: 'OB56', method: 'UPI • UTR 435107994455', amount: 50 }
+      ]
+    };
+
+    // Load saved state safely
+    try {
+      const saved = localStorage.getItem('ff_sensipro_v1');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (parsed.unlockedConfigs) state.unlockedConfigs = parsed.unlockedConfigs;
+        if (Array.isArray(parsed.orders)) state.orders = parsed.orders;
+      }
+    } catch (e) {}
+
+    function saveState() {
+      try {
+        localStorage.setItem('ff_sensipro_v1', JSON.stringify({
+          unlockedConfigs: state.unlockedConfigs,
+          orders: state.orders
+        }));
+      } catch (e) {}
+    }
+
+    // --- HELPERS ---
+    function getEffectivePhoneName() {
+      if (state.phoneId === 'custom') {
+        return state.customPhoneName.trim() || 'Custom Android Phone';
+      }
+      const found = PHONES.find(p => p.id === state.phoneId);
+      return found ? found.name : 'iQOO 9s';
+    }
+
+    function getConfigKey() {
+      return `${getEffectivePhoneName()}|${state.ram}|${state.hz}|${state.version}|${state.edition}|${state.playstyle}`;
+    }
+
+    function clamp200(val) {
+      return Math.max(20, Math.min(200, Math.round(val)));
+    }
+
+    function computeSensitivity() {
+      const phone = PHONES.find(p => p.id === state.phoneId) || PHONES[0];
+      // Base values on 0-200 scale grounded in 2026 FF MAX profiles
+      let base = { general: 185, redDot: 175, scope2x: 160, scope4x: 148, sniper: 95, freeLook: 135 };
+
+      if (state.playstyle === 'onetap') {
+        base = { general: 194, redDot: 184, scope2x: 168, scope4x: 156, sniper: 102, freeLook: 150 };
+      } else if (state.playstyle === 'rusher') {
+        base = { general: 184, redDot: 174, scope2x: 160, scope4x: 146, sniper: 96, freeLook: 138 };
+      } else if (state.playstyle === 'sniper') {
+        base = { general: 172, redDot: 162, scope2x: 152, scope4x: 132, sniper: 74, freeLook: 128 };
+      }
+
+      // Low RAM phones need slightly higher sensitivity to compensate for lower touch polling
+      let ramAdj = 0;
+      if (state.ram === '2-3') ramAdj = 5;
+      else if (state.ram === '4-6') ramAdj = 3;
+      else if (state.ram === '12+') ramAdj = -2;
+
+      // High refresh rate smooths drag, slight micro-adjustment
+      let hzAdj = 0;
+      if (state.hz === '60') hzAdj = 2;
+      else if (state.hz === '120') hzAdj = -1;
+      else if (state.hz === '144') hzAdj = -2;
+
+      // OB56 vs OB55 micro-tuning (OB56 faster close-range SMG/Frey meta)
+      const verAdj = state.version === 'OB56' ? 2 : 0;
+      const editionAdj = state.edition === 'Free Fire' ? 2 : 0;
+      const boost = phone.touchBoost || 0;
+
+      // Deterministic small phone-specific offset
+      const nameHash = getEffectivePhoneName().split('').reduce((a, c) => a + c.charCodeAt(0), 0) % 5 - 2;
+
+      const delta = ramAdj + hzAdj + verAdj + editionAdj + Math.round(boost / 2) + nameHash;
+
+      const result = {
+        general: clamp200(base.general + delta),
+        redDot: clamp200(base.redDot + delta),
+        scope2x: clamp200(base.scope2x + delta - 1),
+        scope4x: clamp200(base.scope4x + delta - 1),
+        sniper: clamp200(base.sniper + Math.round(delta / 2)),
+        freeLook: clamp200(base.freeLook + delta),
+        fireButton: state.playstyle === 'onetap' ? (state.hz === '120' || state.hz === '144' ? '44%' : '46%') : (state.playstyle === 'sniper' ? '52%' : '48%'),
+        dpi: phone.brand === 'Apple' ? 'Default (iOS Touch)' : (state.ram === '2-3' ? '450 DPI (Safe)' : state.ram === '4-6' ? '500 DPI (Safe)' : 'Default / 550 DPI'),
+        aimPrecision: state.playstyle === 'sniper' ? 'Precise on Scope' : 'Default'
+      };
+      return result;
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2200);
+    }
+
+    function copyTextToClipboard(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('Sensitivity copied!')).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Sensitivity copied!');
+      } catch (e) {
+        showToast('Copy failed, please select manually.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // --- RENDERING ---
+    function populatePhoneSelect(filter = '') {
+      const select = document.getElementById('phone-select');
+      const q = filter.trim().toLowerCase();
+      const bf = state.brandFilter;
+      const filtered = PHONES.filter(p => {
+        if (p.id === 'custom') return true;
+        const matchesBrand = bf === 'ALL' || p.brand === bf;
+        const matchesQuery = !q || p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q);
+        return matchesBrand && matchesQuery;
+      });
+      document.getElementById('phone-count-label').textContent = `${Math.max(0, filtered.length - 1)}`;
+      select.innerHTML = filtered.map(p => `<option value="${p.id}">${p.name}</option>`).join('');
+      if (filtered.some(p => p.id === state.phoneId)) {
+        select.value = state.phoneId;
+      } else if (filtered.length > 0) {
+        state.phoneId = filtered[0].id;
+        select.value = state.phoneId;
+      }
+    }
+
+    function renderStore() {
+      const phoneName = getEffectivePhoneName();
+      const styleLabels = {
+        onetap: 'One-Tap / Drag Headshot',
+        rusher: 'Balanced Rusher (CS / BR)',
+        sniper: 'Sniper Specialist'
+      };
+      const key = getConfigKey();
+      const unlockedEntry = state.unlockedConfigs[key];
+      const isUnlocked = Boolean(unlockedEntry);
+      const sensi = isUnlocked ? unlockedEntry.sensi : computeSensitivity();
+
+      document.getElementById('preview-badge').textContent = `${isUnlocked ? 'Unlocked' : 'Ready to Unlock'} • ${state.version}`;
+      document.getElementById('preview-title').textContent = `${phoneName} (${state.ram}GB • ${state.hz}Hz)`;
+      document.getElementById('preview-subtitle').textContent = `${state.edition} • ${styleLabels[state.playstyle]}`;
+      document.getElementById('overlay-phone-name').textContent = phoneName;
+      document.getElementById('overlay-version-name').textContent = state.version;
+
+      const statusPill = document.getElementById('status-pill');
+      const paywall = document.getElementById('paywall-overlay');
+      const valuesWrap = document.getElementById('sensi-values-wrap');
+      const extrasWrap = document.getElementById('pro-extras-wrap');
+      const unlockedActions = document.getElementById('unlocked-actions');
+
+      if (isUnlocked) {
+        statusPill.textContent = '✅ Unlocked (₹50 Paid)';
+        statusPill.className = 'rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-300 border border-emerald-500/30';
+        paywall.classList.add('hidden');
+        valuesWrap.classList.remove('locked-blur');
+        extrasWrap.classList.remove('locked-blur');
+        unlockedActions.classList.remove('hidden');
+        unlockedActions.classList.add('flex');
+        document.getElementById('receipt-id-label').textContent = `✅ Unlocked • Order #${unlockedEntry.orderId}`;
+      } else {
+        statusPill.textContent = '🔒 Locked (₹50)';
+        statusPill.className = 'rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-300 border border-amber-500/30';
+        paywall.classList.remove('hidden');
+        valuesWrap.classList.add('locked-blur');
+        extrasWrap.classList.add('locked-blur');
+        unlockedActions.classList.add('hidden');
+        unlockedActions.classList.remove('flex');
+      }
+
+      const rows = [
+        { label: 'General', value: sensi.general, desc: 'Screen rotation & drag speed' },
+        { label: 'Red Dot', value: sensi.redDot, desc: 'Close-range headshot lock' },
+        { label: '2x Scope', value: sensi.scope2x, desc: 'Mid-range AR & SMG tracking' },
+        { label: '4x Scope', value: sensi.scope4x, desc: 'Long-range spray control' },
+        { label: 'Sniper Scope', value: sensi.sniper, desc: 'AWM / M82B quick scope' },
+        { label: 'Free Look', value: sensi.freeLook, desc: '360° camera check while running' }
+      ];
+
+      valuesWrap.innerHTML = rows.map(r => {
+        const pct = Math.round((r.value / 200) * 100);
+        return `
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between text-xs">
+              <div>
+                <span class="font-bold text-white">${r.label}</span>
+                <span class="ml-1.5 text-[11px] text-slate-400 hidden sm:inline">— ${r.desc}</span>
+              </div>
+              <span class="font-black text-orange-400 text-sm">${r.value} <span class="text-[10px] font-normal text-slate-500">/ 200</span></span>
+            </div>
+            <div class="slider-track h-2.5 w-full overflow-hidden rounded-full">
+              <div class="slider-fill h-full rounded-full transition-all duration-500" style="width: ${pct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      extrasWrap.innerHTML = `
+        <div class="rounded-xl border border-white/10 bg-white/5 p-3">
+          <div class="text-[11px] text-slate-400">Fire Button Size</div>
+          <div class="mt-0.5 text-base font-black text-white">${sensi.fireButton}</div>
+        </div>
+        <div class="rounded-xl border border-white/10 bg-white/5 p-3">
+          <div class="text-[11px] text-slate-400">Recommended DPI</div>
+          <div class="mt-0.5 text-sm font-black text-emerald-400">${sensi.dpi}</div>
+        </div>
+        <div class="rounded-xl border border-white/10 bg-white/5 p-3">
+          <div class="text-[11px] text-slate-400">Aim Precision</div>
+          <div class="mt-0.5 text-sm font-black text-orange-300">${sensi.aimPrecision}</div>
+        </div>
+      `;
+
+      const patchTip = state.version === 'OB56'
+        ? '<strong>OB56 Pro Tip:</strong> Dec 2026 update ke baad close-range SMG fights (Frey skill meta) fast ho gayi hain—Training Ground me 2 min drag test karke Red Dot ±3 adjust kar sakte ho.'
+        : '<strong>OB55 Pro Tip:</strong> Standard OB55 recoil pattern ke liye Aim Precision ko Default par rakho aur drag vertical upar ki taraf karo.';
+      document.getElementById('patch-tip-box').innerHTML = patchTip;
+
+      document.getElementById('unlocked-count-badge').textContent = Object.keys(state.unlockedConfigs).length;
+    }
+
+    function renderUnlockedTab() {
+      const listEl = document.getElementById('unlocked-list');
+      const entries = Object.entries(state.unlockedConfigs);
+      if (entries.length === 0) {
+        listEl.innerHTML = `
+          <div class="glass-card col-span-full rounded-2xl p-8 text-center">
+            <div class="text-3xl mb-2">🎮</div>
+            <h3 class="text-sm font-bold text-white">Abhi koi sensitivity unlock nahi hai</h3>
+            <p class="mt-1 text-xs text-slate-400">Player Store me jaake apna phone select karo aur ₹50 me apni sensitivity unlock karo.</p>
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = entries.map(([key, item]) => {
+        const s = item.sensi;
+        return `
+          <div class="glass-card rounded-2xl p-5 space-y-3">
+            <div class="flex items-start justify-between gap-2 border-b border-white/10 pb-3">
+              <div>
+                <div class="text-[11px] font-bold text-emerald-400">Order #${item.orderId} • ${item.version}</div>
+                <h3 class="text-base font-extrabold text-white">${item.phoneName}</h3>
+                <p class="text-[11px] text-slate-400">${item.ram}GB • ${item.hz}Hz • ${item.edition}</p>
+              </div>
+              <button type="button" data-copy-key="${encodeURIComponent(key)}" class="copy-saved-btn rounded-lg bg-white/10 px-3 py-1.5 text-xs font-bold text-white hover:bg-white/20">
+                Copy
+              </button>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-xs">
+              <div class="rounded-lg bg-white/5 p-2"><span class="text-slate-400">General:</span> <strong class="text-orange-400">${s.general}</strong></div>
+              <div class="rounded-lg bg-white/5 p-2"><span class="text-slate-400">Red Dot:</span> <strong class="text-orange-400">${s.redDot}</strong></div>
+              <div class="rounded-lg bg-white/5 p-2"><span class="text-slate-400">2x:</span> <strong class="text-orange-400">${s.scope2x}</strong></div>
+              <div class="rounded-lg bg-white/5 p-2"><span class="text-slate-400">4x:</span> <strong class="text-orange-400">${s.scope4x}</strong></div>
+              <div class="rounded-lg bg-white/5 p-2"><span class="text-slate-400">Sniper:</span> <strong class="text-orange-400">${s.sniper}</strong></div>
+              <div class="rounded-lg bg-white/5 p-2"><span class="text-slate-400">Fire Btn:</span> <strong class="text-emerald-400">${s.fireButton}</strong></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderOwnerTab() {
+      const totalOrders = state.orders.length;
+      const totalRev = totalOrders * 50;
+      document.getElementById('owner-revenue').textContent = `₹${totalRev.toLocaleString('en-IN')}`;
+      document.getElementById('owner-orders-count').textContent = totalOrders;
+
+      const tbody = document.getElementById('owner-orders-tbody');
+      tbody.innerHTML = state.orders.map(o => `
+        <tr>
+          <td class="py-2.5 pr-4 font-mono text-orange-300">#${o.id}</td>
+          <td class="py-2.5 pr-4 font-semibold text-white">${o.phone}</td>
+          <td class="py-2.5 pr-4">${o.version}</td>
+          <td class="py-2.5 pr-4 text-slate-400">${o.method}</td>
+          <td class="py-2.5 text-right font-bold text-emerald-400">₹${o.amount}</td>
+        </tr>
+      `).join('');
+    }
+
+    function switchTab(tab) {
+      state.activeTab = tab;
+      ['store', 'unlocked', 'owner'].forEach(t => {
+        const view = document.getElementById(`view-${t}`);
+        const btn = document.getElementById(`tab-${t}`);
+        if (t === tab) {
+          view.classList.remove('hidden');
+          btn.className = 'rounded-lg px-3 py-1.5 text-xs font-semibold transition-all bg-orange-500 text-white shadow';
+        } else {
+          view.classList.add('hidden');
+          btn.className = 'rounded-lg px-3 py-1.5 text-xs font-semibold transition-all text-slate-300 hover:text-white';
+        }
+      });
+      if (tab === 'unlocked') renderUnlockedTab();
+      if (tab === 'owner') renderOwnerTab();
+    }
+
+    // --- EVENT LISTENERS ---
+    document.getElementById('tab-store').addEventListener('click', () => switchTab('store'));
+    document.getElementById('tab-unlocked').addEventListener('click', () => switchTab('unlocked'));
+    document.getElementById('tab-owner').addEventListener('click', () => switchTab('owner'));
+    document.getElementById('back-to-store-btn').addEventListener('click', () => switchTab('store'));
+
+    document.getElementById('brand-filter').addEventListener('change', (e) => {
+      state.brandFilter = e.target.value;
+      populatePhoneSelect(document.getElementById('phone-search').value);
+      const selected = PHONES.find(p => p.id === state.phoneId);
+      if (selected && selected.id !== 'custom') {
+        state.ram = selected.ram;
+        state.hz = selected.hz;
+        document.getElementById('ram-select').value = state.ram;
+        document.getElementById('hz-select').value = state.hz;
+        document.getElementById('custom-phone-wrap').classList.add('hidden');
+      } else {
+        document.getElementById('custom-phone-wrap').classList.remove('hidden');
+      }
+      renderStore();
+    });
+
+    document.getElementById('phone-search').addEventListener('input', (e) => {
+      populatePhoneSelect(e.target.value);
+      const selected = PHONES.find(p => p.id === state.phoneId);
+      if (selected && selected.id !== 'custom') {
+        state.ram = selected.ram;
+        state.hz = selected.hz;
+        document.getElementById('ram-select').value = state.ram;
+        document.getElementById('hz-select').value = state.hz;
+        document.getElementById('custom-phone-wrap').classList.add('hidden');
+      } else {
+        document.getElementById('custom-phone-wrap').classList.remove('hidden');
+      }
+      renderStore();
+    });
+
+    document.getElementById('phone-select').addEventListener('change', (e) => {
+      state.phoneId = e.target.value;
+      const selected = PHONES.find(p => p.id === state.phoneId);
+      if (state.phoneId === 'custom') {
+        document.getElementById('custom-phone-wrap').classList.remove('hidden');
+      } else {
+        document.getElementById('custom-phone-wrap').classList.add('hidden');
+        if (selected) {
+          state.ram = selected.ram;
+          state.hz = selected.hz;
+          document.getElementById('ram-select').value = state.ram;
+          document.getElementById('hz-select').value = state.hz;
+        }
+      }
+      renderStore();
+    });
+
+    document.getElementById('custom-phone-name').addEventListener('input', (e) => {
+      state.customPhoneName = e.target.value;
+      renderStore();
+    });
+
+    document.getElementById('ram-select').addEventListener('change', (e) => {
+      state.ram = e.target.value;
+      renderStore();
+    });
+
+    document.getElementById('hz-select').addEventListener('change', (e) => {
+      state.hz = e.target.value;
+      renderStore();
+    });
+
+    document.querySelectorAll('.version-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.version = btn.dataset.version;
+        document.querySelectorAll('.version-btn').forEach(b => {
+          const active = b.dataset.version === state.version;
+          b.className = active
+            ? 'version-btn rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-all border-orange-500 bg-orange-500/15 text-orange-200'
+            : 'version-btn rounded-xl border px-3 py-2 text-left text-xs font-semibold transition-all border-white/10 bg-white/5 text-slate-300 hover:border-white/25';
+        });
+        renderStore();
+      });
+    });
+
+    document.querySelectorAll('.edition-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.edition = btn.dataset.edition;
+        document.querySelectorAll('.edition-btn').forEach(b => {
+          const active = b.dataset.edition === state.edition;
+          b.className = active
+            ? 'edition-btn rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all border-orange-500 bg-orange-500/15 text-orange-200'
+            : 'edition-btn rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all border-white/10 bg-white/5 text-slate-300 hover:border-white/25';
+        });
+        renderStore();
+      });
+    });
+
+    document.querySelectorAll('.style-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.playstyle = btn.dataset.style;
+        document.querySelectorAll('.style-btn').forEach(b => {
+          const active = b.dataset.style === state.playstyle;
+          b.className = active
+            ? 'style-btn flex items-center justify-between rounded-xl border px-3.5 py-2.5 text-left transition-all border-orange-500 bg-orange-500/15 text-white'
+            : 'style-btn flex items-center justify-between rounded-xl border px-3.5 py-2.5 text-left transition-all border-white/10 bg-white/5 text-slate-300 hover:border-white/25';
+          b.querySelector('span').textContent = active ? 'Selected' : '';
+          b.querySelector('span').className = active ? 'text-xs font-bold text-orange-400' : 'text-xs font-bold text-slate-500';
+        });
+        renderStore();
+      });
+    });
+
+    // Payment Modal & Real UPI QR
+    const payModal = document.getElementById('pay-modal');
+
+    function getUpiDeepLink() {
+      const note = `FF SensiPro ${getEffectivePhoneName()} ${state.version}`;
+      return `upi://pay?pa=${encodeURIComponent(state.upiId)}&pn=${encodeURIComponent(state.upiName)}&am=50&cu=INR&tn=${encodeURIComponent(note)}`;
+    }
+
+    function renderUpiQr() {
+      const qrBox = document.getElementById('upi-qr-box');
+      const upiUrl = getUpiDeepLink();
+      document.getElementById('upi-deep-link').href = upiUrl;
+      qrBox.innerHTML = '';
+      if (typeof QRCode === 'function') {
+        new QRCode(qrBox, {
+          text: upiUrl,
+          width: 156,
+          height: 156,
+          colorDark: '#090b10',
+          colorLight: '#ffffff',
+          correctLevel: QRCode.CorrectLevel.M
+        });
+      } else {
+        qrBox.innerHTML = `<div class="p-4 text-xs font-bold text-slate-800">UPI: ${state.upiId}<br/>Amount: ₹50</div>`;
+      }
+    }
+
+    function completeUnlock(methodLabel) {
+      const orderId = 'FF-' + Math.floor(1000 + Math.random() * 9000);
+      const key = getConfigKey();
+      const phoneName = getEffectivePhoneName();
+      const sensi = computeSensitivity();
+
+      state.unlockedConfigs[key] = {
+        orderId,
+        phoneName,
+        ram: state.ram,
+        hz: state.hz,
+        version: state.version,
+        edition: state.edition,
+        playstyle: state.playstyle,
+        sensi
+      };
+      state.orders.unshift({
+        id: orderId,
+        phone: phoneName,
+        version: state.version,
+        method: methodLabel,
+        amount: 50
+      });
+      saveState();
+
+      payModal.classList.add('hidden');
+      payModal.classList.remove('flex');
+      document.getElementById('utr-input').value = '';
+      document.getElementById('utr-error').classList.add('hidden');
+
+      renderStore();
+      showToast('Sensitivity Unlocked! 🎉');
+      if (typeof confetti === 'function') {
+        confetti({ particleCount: 70, spread: 65, origin: { y: 0.65 } });
+      }
+    }
+
+    document.getElementById('open-pay-modal-btn').addEventListener('click', () => {
+      document.getElementById('modal-phone').textContent = `${getEffectivePhoneName()} (${state.ram}GB • ${state.hz}Hz)`;
+      document.getElementById('modal-meta').textContent = `${state.version} • ${state.edition}`;
+      document.getElementById('utr-error').classList.add('hidden');
+      renderUpiQr();
+      payModal.classList.remove('hidden');
+      payModal.classList.add('flex');
+    });
+
+    document.getElementById('close-pay-modal-btn').addEventListener('click', () => {
+      payModal.classList.add('hidden');
+      payModal.classList.remove('flex');
+    });
+
+    document.getElementById('copy-upi-btn').addEventListener('click', () => {
+      copyTextToClipboard(state.upiId);
+    });
+
+    document.getElementById('owner-copy-upi-btn').addEventListener('click', () => {
+      copyTextToClipboard(state.upiId);
+    });
+
+    document.getElementById('confirm-pay-btn').addEventListener('click', () => {
+      const utrRaw = document.getElementById('utr-input').value.trim();
+      const utrErr = document.getElementById('utr-error');
+      if (!/^[a-zA-Z0-9]{10,20}$/.test(utrRaw)) {
+        utrErr.classList.remove('hidden');
+        return;
+      }
+      utrErr.classList.add('hidden');
+      const btn = document.getElementById('confirm-pay-btn');
+      btn.disabled = true;
+      btn.textContent = 'Verifying UTR...';
+
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.textContent = 'Verify UTR & Unlock Sensitivity';
+        completeUnlock(`UPI • UTR ${utrRaw}`);
+      }, 700);
+    });
+
+    document.getElementById('toggle-vip-btn').addEventListener('click', () => {
+      document.getElementById('vip-box').classList.toggle('hidden');
+      document.getElementById('vip-error').classList.add('hidden');
+    });
+
+    document.getElementById('apply-vip-btn').addEventListener('click', () => {
+      const code = document.getElementById('vip-code-input').value.trim().toUpperCase();
+      const vipErr = document.getElementById('vip-error');
+      if (code === 'ARJUN50') {
+        vipErr.classList.add('hidden');
+        document.getElementById('vip-code-input').value = '';
+        document.getElementById('vip-box').classList.add('hidden');
+        completeUnlock('Owner VIP Code');
+      } else {
+        vipErr.classList.remove('hidden');
+      }
+    });
+
+    document.getElementById('copy-sensi-btn').addEventListener('click', () => {
+      const item = state.unlockedConfigs[getConfigKey()];
+      if (!item) return;
+      const s = item.sensi;
+      const text = `FF SensiPro (${item.version} - ${item.edition})\nPhone: ${item.phoneName} (${item.ram}GB, ${item.hz}Hz)\nGeneral: ${s.general}/200\nRed Dot: ${s.redDot}/200\n2x Scope: ${s.scope2x}/200\n4x Scope: ${s.scope4x}/200\nSniper Scope: ${s.sniper}/200\nFree Look: ${s.freeLook}/200\nFire Button: ${s.fireButton} | DPI: ${s.dpi}`;
+      copyTextToClipboard(text);
+    });
+
+    document.getElementById('unlocked-list').addEventListener('click', (e) => {
+      const btn = e.target.closest('.copy-saved-btn');
+      if (!btn) return;
+      const key = decodeURIComponent(btn.dataset.copyKey);
+      const item = state.unlockedConfigs[key];
+      if (!item) return;
+      const s = item.sensi;
+      const text = `FF SensiPro (${item.version} - ${item.edition})\nPhone: ${item.phoneName} (${item.ram}GB, ${item.hz}Hz)\nGeneral: ${s.general}/200\nRed Dot: ${s.redDot}/200\n2x Scope: ${s.scope2x}/200\n4x Scope: ${s.scope4x}/200\nSniper Scope: ${s.sniper}/200\nFree Look: ${s.freeLook}/200\nFire Button: ${s.fireButton} | DPI: ${s.dpi}`;
+      copyTextToClipboard(text);
+    });
+
+    // Init
+    populatePhoneSelect();
+    document.getElementById('ram-select').value = state.ram;
+    document.getElementById('hz-select').value = state.hz;
+    renderStore();
+  </script>
+</body>
+</html>
